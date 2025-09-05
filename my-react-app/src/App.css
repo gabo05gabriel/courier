@@ -1,0 +1,239 @@
+/* Reset global para mantener consistencia entre navegadores */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilos globales para el body */
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background-color: #fafafa;
+  color: #2f2f2f;
+  line-height: 1.6;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8f8f8 0%, #ffffff 100%);
+}
+
+/* Contenedor principal de la aplicación */
+.App {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+/* Navbar - Barra de navegación */
+.navbar {
+  background-color: #005aab;
+  padding: 20px 30px;
+  width: 100%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+
+.navbar-list li {
+  margin: 0 15px;
+}
+
+.navbar-list a {
+  color: #fff;
+  font-size: 1.1em;
+  text-decoration: none;
+  padding: 10px 15px;
+  transition: background-color 0.3s ease;
+  border-radius: 5px;
+}
+
+.navbar-list a:hover {
+  background-color: #003f74;
+}
+
+/* Título del Dashboard */
+.dashboard {
+  background-color: white;
+  padding: 40px 30px;
+  margin-top: 30px;
+  width: 100%;
+  max-width: 900px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.dashboard-title {
+  font-size: 2.5em;
+  color: #005aab;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.dashboard p {
+  font-size: 1.1em;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+/* Estilos para formularios */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.form-group input {
+  width: 100%;
+  max-width: 350px;
+  padding: 12px;
+  margin: 10px 0;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 1em;
+  background-color: #fff;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus {
+  border-color: #005aab;
+  box-shadow: 0 0 5px rgba(0, 90, 171, 0.5);
+  outline: none;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 16px;
+  background-color: #005aab;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin-top: 20px;
+}
+
+button:hover {
+  background-color: #003f74;
+  transform: translateY(-3px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* Estilo para las listas de usuarios */
+.list-group {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+  margin-top: 30px;
+}
+
+.list-group-item {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: box-shadow 0.3s ease;
+}
+
+.list-group-item:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.list-group-item div {
+  text-align: left;
+}
+
+.list-group-item button {
+  padding: 10px 15px;
+  font-size: 14px;
+  background-color: #f44336;
+  border-radius: 5px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.list-group-item button:hover {
+  background-color: #e53935;
+}
+
+/* Estilo de tablas */
+table {
+  width: 100%;
+  margin-top: 30px;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #005aab;
+  color: white;
+}
+
+td {
+  background-color: #f9f9f9;
+}
+
+/* Estilo del footer */
+footer {
+  background-color: #005aab;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 1em;
+  margin-top: auto;
+}
+
+/* Mensajes de alertas */
+.alert {
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 8px;
+  font-size: 1.1em;
+  text-align: center;
+}
+
+.alert.success {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.alert.error {
+  background-color: #f44336;
+  color: white;
+}
+
+.alert.info {
+  background-color: #2196F3;
+  color: white;
+}
+
+.alert.warning {
+  background-color: #ff9800;
+  color: white;
+}
